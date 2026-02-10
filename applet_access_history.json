@@ -1,0 +1,14 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-02-10T06:48:55.103823Z",
+    "firstAccessTime": "2026-02-10T06:01:53.298881Z",
+    "source": {
+      "drive": {
+        "resourceId": "1xYB3nBx9lQYDExNieZXMXUYcUUxCaeNS",
+        "revisionId": "0B3e-jEbJ568qV3RhaSs2QzNSeUMvbURDdHBKcUlsajNCUjRNPQ"
+      }
+    },
+    "name": "Naro: Minimalist Finance Beta 2.0",
+    "description": "An offline-first, minimalist bank statement and debt analyzer using double-entry bookkeeping and NLP-powered transaction parsing."
+  }]
+}
